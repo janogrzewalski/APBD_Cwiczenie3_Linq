@@ -1,0 +1,42 @@
+/Users/pgago/Downloads/materiały_na_stronę/apbd/wykład_3/LinqConsoleLab.PL/bin/Debug/net9.0/LinqConsoleLab.PL
+/Users/pgago/Downloads/materiały_na_stronę/apbd/wykład_3/LinqConsoleLab.PL/bin/Debug/net9.0/LinqConsoleLab.PL.deps.json
+/Users/pgago/Downloads/materiały_na_stronę/apbd/wykład_3/LinqConsoleLab.PL/bin/Debug/net9.0/LinqConsoleLab.PL.runtimeconfig.json
+/Users/pgago/Downloads/materiały_na_stronę/apbd/wykład_3/LinqConsoleLab.PL/bin/Debug/net9.0/LinqConsoleLab.PL.dll
+/Users/pgago/Downloads/materiały_na_stronę/apbd/wykład_3/LinqConsoleLab.PL/bin/Debug/net9.0/LinqConsoleLab.PL.pdb
+/Users/pgago/Downloads/materiały_na_stronę/apbd/wykład_3/LinqConsoleLab.PL/obj/Debug/net9.0/LinqConsoleLab.PL.GeneratedMSBuildEditorConfig.editorconfig
+/Users/pgago/Downloads/materiały_na_stronę/apbd/wykład_3/LinqConsoleLab.PL/obj/Debug/net9.0/LinqConsoleLab.PL.AssemblyInfoInputs.cache
+/Users/pgago/Downloads/materiały_na_stronę/apbd/wykład_3/LinqConsoleLab.PL/obj/Debug/net9.0/LinqConsoleLab.PL.AssemblyInfo.cs
+/Users/pgago/Downloads/materiały_na_stronę/apbd/wykład_3/LinqConsoleLab.PL/obj/Debug/net9.0/LinqConsoleLab.PL.csproj.CoreCompileInputs.cache
+/Users/pgago/Downloads/materiały_na_stronę/apbd/wykład_3/LinqConsoleLab.PL/obj/Debug/net9.0/LinqConsoleLab.PL.dll
+/Users/pgago/Downloads/materiały_na_stronę/apbd/wykład_3/LinqConsoleLab.PL/obj/Debug/net9.0/refint/LinqConsoleLab.PL.dll
+/Users/pgago/Downloads/materiały_na_stronę/apbd/wykład_3/LinqConsoleLab.PL/obj/Debug/net9.0/LinqConsoleLab.PL.pdb
+/Users/pgago/Downloads/materiały_na_stronę/apbd/wykład_3/LinqConsoleLab.PL/obj/Debug/net9.0/LinqConsoleLab.PL.genruntimeconfig.cache
+/Users/pgago/Downloads/materiały_na_stronę/apbd/wykład_3/LinqConsoleLab.PL/obj/Debug/net9.0/ref/LinqConsoleLab.PL.dll
+C:\Users\Janke\Downloads\LinqConsoleLab.PL (1)\LinqConsoleLab.PL\bin\Debug\net9.0\LinqConsoleLab.PL.exe
+C:\Users\Janke\Downloads\LinqConsoleLab.PL (1)\LinqConsoleLab.PL\bin\Debug\net9.0\LinqConsoleLab.PL.deps.json
+C:\Users\Janke\Downloads\LinqConsoleLab.PL (1)\LinqConsoleLab.PL\bin\Debug\net9.0\LinqConsoleLab.PL.runtimeconfig.json
+C:\Users\Janke\Downloads\LinqConsoleLab.PL (1)\LinqConsoleLab.PL\bin\Debug\net9.0\LinqConsoleLab.PL.dll
+C:\Users\Janke\Downloads\LinqConsoleLab.PL (1)\LinqConsoleLab.PL\bin\Debug\net9.0\LinqConsoleLab.PL.pdb
+C:\Users\Janke\Downloads\LinqConsoleLab.PL (1)\LinqConsoleLab.PL\obj\Debug\net9.0\LinqConsoleLab.PL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Janke\Downloads\LinqConsoleLab.PL (1)\LinqConsoleLab.PL\obj\Debug\net9.0\LinqConsoleLab.PL.AssemblyInfoInputs.cache
+C:\Users\Janke\Downloads\LinqConsoleLab.PL (1)\LinqConsoleLab.PL\obj\Debug\net9.0\LinqConsoleLab.PL.AssemblyInfo.cs
+C:\Users\Janke\Downloads\LinqConsoleLab.PL (1)\LinqConsoleLab.PL\obj\Debug\net9.0\LinqConsoleLab.PL.csproj.CoreCompileInputs.cache
+C:\Users\Janke\Downloads\LinqConsoleLab.PL (1)\LinqConsoleLab.PL\obj\Debug\net9.0\LinqConsoleLab.PL.dll
+C:\Users\Janke\Downloads\LinqConsoleLab.PL (1)\LinqConsoleLab.PL\obj\Debug\net9.0\refint\LinqConsoleLab.PL.dll
+C:\Users\Janke\Downloads\LinqConsoleLab.PL (1)\LinqConsoleLab.PL\obj\Debug\net9.0\LinqConsoleLab.PL.pdb
+C:\Users\Janke\Downloads\LinqConsoleLab.PL (1)\LinqConsoleLab.PL\obj\Debug\net9.0\LinqConsoleLab.PL.genruntimeconfig.cache
+C:\Users\Janke\Downloads\LinqConsoleLab.PL (1)\LinqConsoleLab.PL\obj\Debug\net9.0\ref\LinqConsoleLab.PL.dll
+C:\Users\Janke\Desktop\APBD_Cwiczenie3_Linq\LinqConsoleLab.PL\bin\Debug\net9.0\LinqConsoleLab.PL.exe
+C:\Users\Janke\Desktop\APBD_Cwiczenie3_Linq\LinqConsoleLab.PL\bin\Debug\net9.0\LinqConsoleLab.PL.deps.json
+C:\Users\Janke\Desktop\APBD_Cwiczenie3_Linq\LinqConsoleLab.PL\bin\Debug\net9.0\LinqConsoleLab.PL.runtimeconfig.json
+C:\Users\Janke\Desktop\APBD_Cwiczenie3_Linq\LinqConsoleLab.PL\bin\Debug\net9.0\LinqConsoleLab.PL.dll
+C:\Users\Janke\Desktop\APBD_Cwiczenie3_Linq\LinqConsoleLab.PL\bin\Debug\net9.0\LinqConsoleLab.PL.pdb
+C:\Users\Janke\Desktop\APBD_Cwiczenie3_Linq\LinqConsoleLab.PL\obj\Debug\net9.0\LinqConsoleLab.PL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Janke\Desktop\APBD_Cwiczenie3_Linq\LinqConsoleLab.PL\obj\Debug\net9.0\LinqConsoleLab.PL.AssemblyInfoInputs.cache
+C:\Users\Janke\Desktop\APBD_Cwiczenie3_Linq\LinqConsoleLab.PL\obj\Debug\net9.0\LinqConsoleLab.PL.AssemblyInfo.cs
+C:\Users\Janke\Desktop\APBD_Cwiczenie3_Linq\LinqConsoleLab.PL\obj\Debug\net9.0\LinqConsoleLab.PL.csproj.CoreCompileInputs.cache
+C:\Users\Janke\Desktop\APBD_Cwiczenie3_Linq\LinqConsoleLab.PL\obj\Debug\net9.0\LinqConsoleLab.PL.dll
+C:\Users\Janke\Desktop\APBD_Cwiczenie3_Linq\LinqConsoleLab.PL\obj\Debug\net9.0\refint\LinqConsoleLab.PL.dll
+C:\Users\Janke\Desktop\APBD_Cwiczenie3_Linq\LinqConsoleLab.PL\obj\Debug\net9.0\LinqConsoleLab.PL.pdb
+C:\Users\Janke\Desktop\APBD_Cwiczenie3_Linq\LinqConsoleLab.PL\obj\Debug\net9.0\LinqConsoleLab.PL.genruntimeconfig.cache
+C:\Users\Janke\Desktop\APBD_Cwiczenie3_Linq\LinqConsoleLab.PL\obj\Debug\net9.0\ref\LinqConsoleLab.PL.dll
